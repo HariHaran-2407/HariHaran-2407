@@ -4,50 +4,78 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hariharan-2407"><img src="https://www.gitskins.com/api/section/hero?username=hariharan-2407&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F84628313%3Fv%3D4" alt="hariharan-2407 hero visual" /></a>
 </p>
 
-**Hariharan Thangarasu** · Data Engineer | Data Quality Analyst
+**Hariharan Thangarasu** · Data Engineer
 
-## Currently learning
+Data Engineer with experience in ETL, data quality validation, SQL, and cloud data platforms. Exploring AWS, Snowflake, PySpark, and modern data engineering workflows.
 
-- Jupyter Notebook
+## Currently Exploring
+
 - Python
-- Dockerfile
+- Jupyter Notebook
+- Docker
 
 📍 Based in **Chennai** · 🏢 Working at **Tata Consultancy Services Ltd** · 
 
-## Tools I’m practicing
+## Technical Skills & Tools
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=hariharan-2407&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F84628313%3Fv%3D4" alt="hariharan-2407 stack visual" />
 </p>
 
-## Projects in progress
+## 🚀 Featured Data Engineering Projects
 
-<details>
-<summary><b>nyc-taxi-data-engineering</b> · Python</summary>
+<p align="center">
+  <i>Building practical data pipelines and exploring modern data engineering technologies.</i>
+</p>
 
-A selected project from this GitHub profile.<br/>
-⭐ 1 · 🍴 0
+### 🚕 NYC Taxi Data Engineering Pipeline
+**Python · PySpark · AWS S3 · AWS Glue · Apache Airflow · SQL**
 
-[View repository](https://github.com/HariHaran-2407/nyc-taxi-data-engineering)
-</details>
+An end-to-end data engineering project using NYC Taxi trip data to build a scalable cloud-based ETL pipeline.
 
-<details>
-<summary><b>Airbnb_Snowflake_DBT_Data_Engineer_Project</b> · Python</summary>
+- Ingesting monthly NYC Taxi datasets into Amazon S3.
+- Processing and transforming data using AWS Glue and PySpark.
+- Organizing data into Bronze and Gold layers.
+- Orchestrating data workflows using Apache Airflow.
+- Exploring incremental processing and SCD Type 1 implementation.
 
-A selected project from this GitHub profile.<br/>
-⭐ 1 · 🍴 0
+[📂 View Project Repository](https://github.com/HariHaran-2407/nyc-taxi-data-engineering)
 
-[View repository](https://github.com/HariHaran-2407/Airbnb_Snowflake_DBT_Data_Engineer_Project)
-</details>
+---
 
-<details>
-<summary><b>Retail-Orders-ETL-Pipeline-using-Airflow-and-AWS</b> · Jupyter Notebook</summary>
+### 🏡 Airbnb Data Engineering Project
+**Snowflake · SQL · dbt · Python**
 
-A selected project from this GitHub profile.<br/>
-⭐ 1 · 🍴 0
+A data engineering project focused on building an analytical data warehouse using Snowflake and dbt.
 
-[View repository](https://github.com/HariHaran-2407/Retail-Orders-ETL-Pipeline-using-Airflow-and-AWS)
-</details>
+- Exploring data transformation workflows using dbt.
+- Implementing structured data models.
+- Working with Snowflake data warehouse concepts.
+- Developing an analytics-ready data transformation pipeline.
+
+[📂 View Project Repository](https://github.com/HariHaran-2407/Airbnb_Snowflake_DBT_Data_Engineer_Project)
+
+---
+
+### 🛒 Retail Orders ETL Pipeline
+**Python · AWS S3 · AWS Glue · PySpark · Apache Airflow · Databricks**
+
+An end-to-end ETL pipeline designed to ingest, process, and transform retail order data using AWS services.
+
+- Extracting data from APIs and CSV sources.
+- Storing raw data in Amazon S3.
+- Transforming datasets using AWS Glue and PySpark.
+- Implementing Bronze, Silver, and Gold data layers.
+- Orchestrating ETL workflows using Apache Airflow.
+- Preparing analytical datasets for reporting.
+
+[📂 View Project Repository](https://github.com/HariHaran-2407/Retail-Orders-ETL-Pipeline-using-Airflow-and-AWS)
+
+---
+
+<p align="center">
+  <b>⚡ Explore my repositories and follow my data engineering journey!</b>
+</p>
 
 ## Learning streak
 
