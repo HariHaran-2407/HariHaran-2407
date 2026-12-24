@@ -10,17 +10,14 @@ Data Engineer with experience in ETL, data quality validation, SQL, and cloud da
 
 ## Currently Exploring
 
+- SQL
 - Python
+- AWS
+- DBT
 - Jupyter Notebook
 - Docker
 
 📍 Based in **Chennai** · 🏢 Working at **Tata Consultancy Services Ltd** · 
-
-## Technical Skills & Tools
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=hariharan-2407&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F84628313%3Fv%3D4" alt="hariharan-2407 stack visual" />
-</p>
 
 ## 🚀 Featured Data Engineering Projects
 
