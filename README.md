@@ -24,15 +24,15 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,20&height=3&width=100%" alt="divider" />
+---
 
-### `whoami` · About
+### About
 
 Data Engineer with hands-on experience in **ETL development**, **data quality validation**, **SQL**, and **cloud data platforms**. Currently exploring **AWS**, **Snowflake**, **PySpark**, and modern analytics engineering workflows.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,20&height=3&width=100%" alt="divider" />
+---
 
-### `stack` · Tech & Currently Exploring
+### Tech Stack & Currently Exploring
 
 <div align="center">
 
@@ -50,9 +50,9 @@ Data Engineer with hands-on experience in **ETL development**, **data quality va
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,20&height=3&width=100%" alt="divider" />
+---
 
-### `projects` · Featured Data Engineering Pipelines
+### Featured Data Engineering Projects
 
 <table width="100%">
   <tr>
@@ -124,9 +124,9 @@ Data Engineer with hands-on experience in **ETL development**, **data quality va
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,20&height=3&width=100%" alt="divider" />
+---
 
-### `metrics` · GitSkins Stats, Heatmap & Contribution Snake
+### Activity & Contribution Streak
 
 <div align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=hariharan-2407&theme=github-dark" alt="hariharan-2407 GitHub stats" width="100%" />
@@ -140,9 +140,9 @@ Data Engineer with hands-on experience in **ETL development**, **data quality va
   </picture>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,20&height=3&width=100%" alt="divider" />
+---
 
-### `connect` · Say Hello
+### Connect
 
 <div align="center">
   <a href="https://www.linkedin.com/in/hariharan-thangarasu/">
@@ -155,7 +155,3 @@ Data Engineer with hands-on experience in **ETL development**, **data quality va
     <img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=00d9ff" alt="GitHub" />
   </a>
 </div>
-
-<br />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161b22,50:0d1117,100:00d9ff&height=110&section=footer&animation=fadeIn" width="100%" />
