@@ -5,7 +5,7 @@
   </a>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=620&lines=Building+Scalable+Cloud+ETL+Pipelines;AWS+%7C+Snowflake+%7C+PySpark+%7C+dbt+%7C+Airflow;Turning+Raw+Data+Into+Analytics-Ready+Assets" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=640&lines=Building+Scalable+Cloud+ETL+Pipelines;AWS+%7C+Snowflake+%7C+PySpark+%7C+dbt+%7C+Airflow;Medallion+Architecture+%E2%80%A2+SCD+Type+1+%26+2;Turning+Raw+Data+Into+Analytics-Ready+Assets" alt="Typing SVG" />
   </a>
 
   <p>
@@ -24,13 +24,13 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,20&height=3&width=100%" alt="divider" />
 
 ### `whoami` · About
 
 Data Engineer with hands-on experience in **ETL development**, **data quality validation**, **SQL**, and **cloud data platforms**. Currently exploring **AWS**, **Snowflake**, **PySpark**, and modern analytics engineering workflows.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,20&height=3&width=100%" alt="divider" />
 
 ### `stack` · Tech & Currently Exploring
 
@@ -50,7 +50,7 @@ Data Engineer with hands-on experience in **ETL development**, **data quality va
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,20&height=3&width=100%" alt="divider" />
 
 ### `projects` · Featured Data Engineering Pipelines
 
@@ -65,6 +65,14 @@ Data Engineer with hands-on experience in **ETL development**, **data quality va
         <li><b>Transformation:</b> Cleaned and modeled datasets using <b>AWS Glue</b> and <b>PySpark</b> across medallion layers.</li>
         <li><b>Orchestration:</b> Scheduled workflows with <b>Apache Airflow</b>, exploring incremental processing and <b>SCD Type 1</b> logic.</li>
       </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=00d9ff" alt="Python" />
+        <img src="https://img.shields.io/badge/PySpark-161b22?style=flat-square&logo=apachespark&logoColor=7aa2f7" alt="PySpark" />
+        <img src="https://img.shields.io/badge/AWS%20S3-161b22?style=flat-square&logo=amazons3&logoColor=00d9ff" alt="AWS S3" />
+        <img src="https://img.shields.io/badge/AWS%20Glue-161b22?style=flat-square&logo=amazonwebservices&logoColor=7aa2f7" alt="AWS Glue" />
+        <img src="https://img.shields.io/badge/Airflow-161b22?style=flat-square&logo=apacheairflow&logoColor=00d9ff" alt="Airflow" />
+        <img src="https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=postgresql&logoColor=7aa2f7" alt="SQL" />
+      </p>
       <a href="https://github.com/HariHaran-2407/nyc-taxi-data-engineering">
         <img src="https://img.shields.io/badge/View%20Repository-00d9ff?style=for-the-badge&logo=github&logoColor=0d1117" alt="View NYC Taxi Repo" />
       </a>
@@ -80,6 +88,12 @@ Data Engineer with hands-on experience in **ETL development**, **data quality va
         <li><b>Modeling:</b> Built modular, reusable SQL transformation pipelines using <b>dbt</b>.</li>
         <li><b>Analytics Delivery:</b> Delivered clean, governed, and analytics-ready datasets for downstream consumption.</li>
       </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Snowflake-161b22?style=flat-square&logo=snowflake&logoColor=00d9ff" alt="Snowflake" />
+        <img src="https://img.shields.io/badge/dbt-161b22?style=flat-square&logo=dbt&logoColor=7aa2f7" alt="dbt" />
+        <img src="https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=postgresql&logoColor=00d9ff" alt="SQL" />
+        <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=7aa2f7" alt="Python" />
+      </p>
       <a href="https://github.com/HariHaran-2407/Airbnb_Snowflake_DBT_Data_Engineer_Project">
         <img src="https://img.shields.io/badge/View%20Repository-7aa2f7?style=for-the-badge&logo=github&logoColor=0d1117" alt="View Airbnb Repo" />
       </a>
@@ -95,6 +109,14 @@ Data Engineer with hands-on experience in **ETL development**, **data quality va
         <li><b>Medallion Architecture:</b> Implemented full <b>Bronze, Silver, and Gold</b> refinement layers with PySpark and Databricks.</li>
         <li><b>Orchestration:</b> Automated end-to-end ETL scheduling and dependency handling via <b>Apache Airflow</b>.</li>
       </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=00d9ff" alt="Python" />
+        <img src="https://img.shields.io/badge/AWS%20S3-161b22?style=flat-square&logo=amazons3&logoColor=7aa2f7" alt="AWS S3" />
+        <img src="https://img.shields.io/badge/AWS%20Glue-161b22?style=flat-square&logo=amazonwebservices&logoColor=00d9ff" alt="AWS Glue" />
+        <img src="https://img.shields.io/badge/PySpark-161b22?style=flat-square&logo=apachespark&logoColor=7aa2f7" alt="PySpark" />
+        <img src="https://img.shields.io/badge/Airflow-161b22?style=flat-square&logo=apacheairflow&logoColor=00d9ff" alt="Airflow" />
+        <img src="https://img.shields.io/badge/Databricks-161b22?style=flat-square&logo=databricks&logoColor=7aa2f7" alt="Databricks" />
+      </p>
       <a href="https://github.com/HariHaran-2407/Retail-Orders-ETL-Pipeline-using-Airflow-and-AWS">
         <img src="https://img.shields.io/badge/View%20Repository-00d9ff?style=for-the-badge&logo=github&logoColor=0d1117" alt="View Retail Orders Repo" />
       </a>
@@ -102,17 +124,23 @@ Data Engineer with hands-on experience in **ETL development**, **data quality va
   </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,20&height=3&width=100%" alt="divider" />
 
-### `metrics` · GitSkins Stats & Heatmap
+### `metrics` · GitSkins Stats, Heatmap & Contribution Snake
 
 <div align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=hariharan-2407&theme=github-dark" alt="hariharan-2407 GitHub stats" width="100%" />
   <br /><br />
   <img src="https://www.gitskins.com/api/section/heatmap?username=hariharan-2407&theme=github-dark" alt="hariharan-2407 contribution heatmap" width="100%" />
+  <br /><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hariharan-2407/hariharan-2407/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hariharan-2407/hariharan-2407/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/hariharan-2407/hariharan-2407/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,20&height=3&width=100%" alt="divider" />
 
 ### `connect` · Say Hello
 
@@ -127,3 +155,7 @@ Data Engineer with hands-on experience in **ETL development**, **data quality va
     <img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=00d9ff" alt="GitHub" />
   </a>
 </div>
+
+<br />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161b22,50:0d1117,100:00d9ff&height=110&section=footer&animation=fadeIn" width="100%" />
