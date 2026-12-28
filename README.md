@@ -1,91 +1,124 @@
-## Learning log
+<div align="center">
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hariharan-2407"><img src="https://www.gitskins.com/api/section/hero?username=hariharan-2407&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F84628313%3Fv%3D4" alt="hariharan-2407 hero visual" /></a>
-</p>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hariharan-2407">
+    <img src="https://www.gitskins.com/api/section/hero?username=hariharan-2407&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F84628313%3Fv%3D4" alt="hariharan-2407 hero visual" width="100%" />
+  </a>
 
-**Hariharan Thangarasu** · Data Engineer
+  <h1>Hariharan Thangarasu</h1>
+  <p>
+    <b>Data Engineer</b> · Building scalable ETL pipelines & modern cloud data platforms
+  </p>
 
-Data Engineer with experience in ETL, data quality validation, SQL, and cloud data platforms. Exploring AWS, Snowflake, PySpark, and modern data engineering workflows.
+  <p>
+    <img src="https://img.shields.io/badge/Location-Chennai-2f363d?style=flat-square&logo=googlemaps&logoColor=white" alt="Location: Chennai" />
+    <img src="https://img.shields.io/badge/Work-Tata%20Consultancy%20Services-1f425f?style=flat-square" alt="TCS" />
+    <a href="https://github.com/hariharan-2407">
+      <img src="https://img.shields.io/badge/GitHub-hariharan--2407-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
 
-## Currently Exploring
-
-- SQL
-- Python
-- AWS
-- DBT
-- Jupyter Notebook
-- Docker
-
-📍 Based in **Chennai** · 🏢 Working at **Tata Consultancy Services Ltd** · 
-
-## 🚀 Featured Data Engineering Projects
-
-<p align="center">
-  <i>Building practical data pipelines and exploring modern data engineering technologies.</i>
-</p>
-
-### 🚕 NYC Taxi Data Engineering Pipeline
-**Python · PySpark · AWS S3 · AWS Glue · Apache Airflow · SQL**
-
-An end-to-end data engineering project using NYC Taxi trip data to build a scalable cloud-based ETL pipeline.
-
-- Ingesting monthly NYC Taxi datasets into Amazon S3.
-- Processing and transforming data using AWS Glue and PySpark.
-- Organizing data into Bronze and Gold layers.
-- Orchestrating data workflows using Apache Airflow.
-- Exploring incremental processing and SCD Type 1 implementation.
-
-[📂 View Project Repository](https://github.com/HariHaran-2407/nyc-taxi-data-engineering)
+</div>
 
 ---
 
-### 🏡 Airbnb Data Engineering Project
-**Snowflake · SQL · dbt · Python**
+### About
 
-A data engineering project focused on building an analytical data warehouse using Snowflake and dbt.
-
-- Exploring data transformation workflows using dbt.
-- Implementing structured data models.
-- Working with Snowflake data warehouse concepts.
-- Developing an analytics-ready data transformation pipeline.
-
-[📂 View Project Repository](https://github.com/HariHaran-2407/Airbnb_Snowflake_DBT_Data_Engineer_Project)
+Data Engineer with hands-on experience in **ETL development**, **data quality validation**, **SQL**, and **cloud data platforms**. Currently exploring **AWS**, **Snowflake**, **PySpark**, and modern analytics engineering workflows.
 
 ---
 
-### 🛒 Retail Orders ETL Pipeline
-**Python · AWS S3 · AWS Glue · PySpark · Apache Airflow · Databricks**
+### Tech Stack & Currently Exploring
 
-An end-to-end ETL pipeline designed to ingest, process, and transform retail order data using AWS services.
+<div align="center">
 
-- Extracting data from APIs and CSV sources.
-- Storing raw data in Amazon S3.
-- Transforming datasets using AWS Glue and PySpark.
-- Implementing Bronze, Silver, and Gold data layers.
-- Orchestrating ETL workflows using Apache Airflow.
-- Preparing analytical datasets for reporting.
+  ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+  ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+  ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+  ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+  ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-[📂 View Project Repository](https://github.com/HariHaran-2407/Retail-Orders-ETL-Pipeline-using-Airflow-and-AWS)
+  ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+  ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+  ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+  ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+
+</div>
 
 ---
 
-<p align="center">
-  <b>⚡ Explore my repositories and follow my data engineering journey!</b>
-</p>
+### Featured Data Engineering Projects
 
-## Learning streak
+<table>
+  <tr>
+    <td width="100%">
+      <h4>🚕 NYC Taxi Data Engineering Pipeline</h4>
+      <p>
+        <code>Python</code> <code>PySpark</code> <code>AWS S3</code> <code>AWS Glue</code> <code>Apache Airflow</code> <code>SQL</code>
+      </p>
+      <p>An end-to-end cloud-based ETL pipeline processing monthly NYC Taxi trip datasets.</p>
+      <ul>
+        <li>Ingests raw monthly datasets into <b>Amazon S3</b> and transforms them with <b>AWS Glue &amp; PySpark</b>.</li>
+        <li>Structures data into <b>Bronze</b> and <b>Gold</b> medallion layers.</li>
+        <li>Orchestrates workflows via <b>Apache Airflow</b>, exploring incremental loads and <b>SCD Type 1</b>.</li>
+      </ul>
+      <a href="https://github.com/HariHaran-2407/nyc-taxi-data-engineering"><b>→ View Repository</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      <h4>🏡 Airbnb Data Engineering Project</h4>
+      <p>
+        <code>Snowflake</code> <code>SQL</code> <code>dbt</code> <code>Python</code>
+      </p>
+      <p>An analytical data warehouse pipeline built with Snowflake and dbt.</p>
+      <ul>
+        <li>Implements structured, modular data transformation workflows using <b>dbt</b>.</li>
+        <li>Applies modern <b>Snowflake</b> cloud data warehousing concepts.</li>
+        <li>Delivers clean, analytics-ready datasets for downstream reporting.</li>
+      </ul>
+      <a href="https://github.com/HariHaran-2407/Airbnb_Snowflake_DBT_Data_Engineer_Project"><b>→ View Repository</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      <h4>🛒 Retail Orders ETL Pipeline</h4>
+      <p>
+        <code>Python</code> <code>AWS S3</code> <code>AWS Glue</code> <code>PySpark</code> <code>Apache Airflow</code> <code>Databricks</code>
+      </p>
+      <p>A scalable retail analytics pipeline integrating API and flat-file ingestion.</p>
+      <ul>
+        <li>Extracts data from <b>APIs</b> and <b>CSV sources</b> into raw <b>Amazon S3</b> storage.</li>
+        <li>Processes datasets using <b>AWS Glue &amp; PySpark</b> across <b>Bronze, Silver, and Gold</b> layers.</li>
+        <li>Automates end-to-end orchestration with <b>Apache Airflow</b> for reporting-ready tables.</li>
+      </ul>
+      <a href="https://github.com/HariHaran-2407/Retail-Orders-ETL-Pipeline-using-Airflow-and-AWS"><b>→ View Repository</b></a>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
+---
+
+### Activity & Contribution Streak
+
+<div align="center">
   <img src="https://www.gitskins.com/api/section/heatmap?username=hariharan-2407&theme=zen" alt="hariharan-2407 contribution activity" />
-</p>
+</div>
 
-## Say hello
+---
+
+### Connect
+
+<div align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=hariharan-2407&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F84628313%3Fv%3D4" alt="hariharan-2407 social visual" />
+  <br /><br />
+  <a href="https://github.com/hariharan-2407">
+    <img src="https://img.shields.io/badge/Explore%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
+  </a>
+</div>
+
+<br />
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=hariharan-2407&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F84628313%3Fv%3D4" alt="hariharan-2407 social visual" />
+  <sub>Hariharan Thangarasu · <a href="https://www.gitskins.com/readme-generator?template=community-student-remix-xzws">Student Remix</a> template by <a href="https://www.gitskins.com/creators/Frost-Asnyc">@Frost-Asnyc</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=hariharan-2407">GitSkins</a></sub>
 </p>
-
-<a href="https://github.com/hariharan-2407">GitHub</a>
-
-<p align="center"><sub>Hariharan Thangarasu · <a href="https://www.gitskins.com/readme-generator?template=community-student-remix-xzws">Student Remix</a> template by <a href="https://www.gitskins.com/creators/Frost-Asnyc">@Frost-Asnyc</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=student">Student</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=hariharan-2407">GitSkins</a></sub></p>
