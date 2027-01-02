@@ -7,6 +7,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hariharan-thangarasu/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hariharan-2407)
 
-[![Visit My Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://https://hariharan-thangarasu.vercel.app/)
+[![Visit My Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hariharan-thangarasu.vercel.app/)
 
 </div>
