@@ -1,7 +1,8 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Hariharan+Thangarasu;Data+Engineering+%26+Cloud+Enthusiast;Building+Reliable+Pipelines+%26+Automation;Explore+My+Projects+%26+Portfolio+Below)](https://your-portfolio-link.com)
+[![Hariharan Thangarasu](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2200&pause=1200&color=22D3EE&center=true&vCenter=true&multiline=true&width=640&height=90&lines=Hariharan+Thangarasu;Data+Engineering+Enthusiast)](https://hariharan-thangarasu.vercel.app/)
+
 
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hariharanthangarasu@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hariharan-thangarasu/)
